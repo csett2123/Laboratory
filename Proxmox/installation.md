@@ -31,6 +31,8 @@ In VMWare, create a new Virtual Machine, this opens the 'New Virtual Machine Wiz
 
 PS: In the VMs settings -> Processor Settings -> Make sure that 'Virtualize Intel VT-x/EPT or AMD-V/RVI' is turned on. If left off then Proxmox will not be able to host any VMs/Containers.
 
+----------------------------------------------------------------------------------------------------------------
+
 In the Proxmox Boot Screen:
 
 1.) We will do the graphical install. 
